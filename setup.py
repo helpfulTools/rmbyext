@@ -1,6 +1,11 @@
 import os.path
 from setuptools import setup
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 # The directory containing this file
 HERE = os.path.abspath(os.path.dirname(__file__))
 
@@ -17,7 +22,7 @@ setup(
     long_description_content_type="text/markdown",
     url="https://github.com/fhsinchy/rmbyext",
     author="Remove by Extension",
-    author_email="mail@farhan.info",
+    author_email="shovik.is.here@gmail.com",
     license="GPL-3.0",
     classifiers=[
         "License :: OSI Approved :: GPL-3.0 License",
